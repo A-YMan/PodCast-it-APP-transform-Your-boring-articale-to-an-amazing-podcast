@@ -1,0 +1,17 @@
+{
+  "short_name": "PodGenie",
+  "name": "PodGenie AI Podcast",
+  "description": "Turn any content into an engaging audio conversation.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3048/3048122.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a",
+  "orientation": "portrait"
+}
